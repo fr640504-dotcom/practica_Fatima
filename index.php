@@ -24,6 +24,15 @@
         </header>
         <main>
             <h1>Bienvenidos a la página de Fátima</h1>
+            <div class="card text-start">
+                <img class="card-img-top" src="holder.js/100px180/" alt="Title" />
+                <div class="card-body">
+                    <h4 class="card-title">Binvenidos a mi página</h4>
+                    <p class="card-text">Autor: Fatima Marroquin Rentería</p>
+                    <p class="card-text">Email: fr6504@gmail.com</p>
+                </div>
+            </div>
+            
         </main>
         <footer>
             <!-- place footer here -->
